@@ -9,12 +9,12 @@ cask "tethrnet" do
 
   livecheck do
     url "https://tethrnet.app/appcast.xml"
-    strategy :sparkle
+    strategy :sparkle, &:short_version
   end
 
   auto_updates true
   depends_on arch: :arm64
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
 
   app "TethrNet.app"
   binary "#{appdir}/TethrNet.app/Contents/MacOS/TethrNet", target: "tethrnet"
