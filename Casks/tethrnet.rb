@@ -1,6 +1,6 @@
 cask "tethrnet" do
-  version "1.17"
-  sha256 "787cf1d1f7779f455f88afb9b1a07df445debddca589cbe548f458f783ff5328"
+  version "1.17.1"
+  sha256 "0f1846c7d3b27173cc3a56373f6ec1b4c087028c6652cc2911ff9ebd686f039b"
 
   url "https://tethrnet.app/releases/TethrNet-#{version}.zip"
   name "TethrNet"
